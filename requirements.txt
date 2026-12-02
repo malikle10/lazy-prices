@@ -1,0 +1,3 @@
+edgartools>=6.4,<7
+openpyxl
+anthropic  # optional, only for --analyze

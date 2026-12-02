@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+hunt_cache/
+hunt_state.json
+hunt_log.txt
+*.xlsx
+picks.csv
+smallcaps_2B.txt
+.env
